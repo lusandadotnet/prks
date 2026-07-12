@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  /* This tells Tailwind to use Inter as the default font-sans */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
